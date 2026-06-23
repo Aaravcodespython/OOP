@@ -26,12 +26,12 @@ pygame.display.set_caption("Rectangle class")
 class Rectangle():
     #setting properties using constructor function called __init__
     
-    def __init__(self):
-        self.width = 75
-        self.height = 150
-        self.color = (255,0,0)
-        self.x = WIDTH/2
-        self.y = HEIGHT/2
+    def __init__(self,width,height,color,x,y):
+        self.width = width
+        self.height = height
+        self.color = color
+        self.x = x
+        self.y = y
         self.surface = screen
     
     def draw_rect(self):
@@ -39,7 +39,8 @@ class Rectangle():
 
 
 #creating rectangle object using the blueprint
-redrect = Rectangle()
+redrect = Rectangle(175,100,(255,0,0),50,150)
+greenrect = Rectangle(50,200,(0,255,0),500,250)
 
 #keeping window open
 running = True
@@ -49,6 +50,7 @@ while running:
 
     #drawing redrect object on the screen
     redrect.draw_rect()
+    greenrect.draw_rect()
     #getting all the events and checking for quit event
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
