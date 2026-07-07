@@ -23,6 +23,26 @@ class Employee (Person): #Person is the parent class and by writing Person in th
         super().showdetail()
         print(f"my company is {self.company}, I've had {self.yoe} years of experience, my position in work is {self.position}.")
 
+class Student (Person):
+    def __init__(self, firstname, secondname, age, form, room, school, score, house, year):
+        super().__init__(firstname, secondname, age)
+        self.form = form
+        self.room = room
+        self.school = school
+        self.score = score
+        self.house = house
+        self.year = year
+
+    def showstudentinfo(self):
+        super().showdetail()
+        print(f"my school is {self.school}, my score is {self.score}, my room is {self.room}, I am in Year {self.year}, my form is {self.form} and my house is {self.house}.")
+
 e1 = Employee("Bob", "Jow", 30.125, "Factory of stuff", 1.5, "secondary manager")
+s1 = Student("Bobby", "Jowy", "9.0625", "4.5AA", "WEWEWEWE1", "Educational information or something in a random building that the building could've been anything else but it became this and the information you might not use in the future", "80.800320 and 32", "Oaklanfirenaifireartater","4.5")
+e2 = Employee("","","","","","")
+s2 = Student("","","","","","","","","")
 
 e1.showemployeeinfo()
+s1.showstudentinfo()
+e2.showemployeeinfo()
+s2.showstudentinfo()
